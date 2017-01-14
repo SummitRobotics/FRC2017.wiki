@@ -13,7 +13,7 @@
 
 ## Proposing Changes
 ### You must be a collaborator on this project in order to upload changes - let us know if you want to help!
-**IMPORTANT:** Make sure the file system you are uploading is the same as it was originally (except for new additions), or everything will get screwed up!
+**IMPORTANT:** Make sure the file system you are uploading is the same as it was originally (except for your new additions) or everything will get screwed up!
 
 1. On the project's main GitHub page, click "Upload files"
 
