@@ -14,6 +14,8 @@
 ## Proposing Changes
 **IMPORTANT:** Make sure the file system you are uploading is the same as it was originally (except for new additions), or everything will get screwed up!
 
+### You must be a collaborator on this project in order to upload changes - let us know if you want to help!
+
 1. On the project's main GitHub page, click "Upload files"
 
 2. Drag the "5468_2017_Code" folder from your Eclipse workspace to the area that says "Drag files here to add them to your repository" **or** choose the "5468_2017_Code" folder using the "choose your files" button - it should upload the folders and files correctly
