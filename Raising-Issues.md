@@ -11,4 +11,4 @@
 
 5. Click "Submit new issue"
 
-6. Your issue will be reviewed and we'll work to fix it or disregard it all-together - whichever makes the most sense to us
+6. Your issue will be reviewed and we'll work to fix it or disregard it alltogether - whichever makes the most sense to us
