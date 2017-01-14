@@ -1,4 +1,4 @@
-[<< Back to Home](https://github.com/SummitRobotics/FRC2017/wiki/home)
+[<< Back to Home](https://github.com/SummitRobotics/FRC2017/wiki/Home)
 # Resources
 
 WPI Java Reference: <http://first.wpi.edu/FRC/roborio/release/docs/java/>
