@@ -12,4 +12,21 @@
 5. Click "Finish", and you're done!
 
 ## Proposing Changes
-1. On the project's main GitHub page, click "Upload Files"
+1. On the project's main GitHub page, click "Upload files"
+
+2. Drag the "5468_2017_Code" folder from your Eclipse workspace to the area that says "Drag files here to add them to your repository" - it should upload the folders and files correctly
+
+**IMPORTANT**
+Make sure the file system you are uploading is the same as it was originally, or everything will get screwed up!
+
+**ALSO VERY IMPORTANT**
+3. In the "Commit changes" box near the bottom, click the button next to "Create a new branch for this commit and start a new pull request" to select it
+
+4. Click "Propose changes", now a new page should open that says "Open a pull request"
+
+5. Title your changes something meaningful, like "Fixed the vision system" or "Fixed a bug that causes the robot to explode"
+
+6. Leave any comments as needed
+
+7. Click "Create pull request" - a collaborator will review your changes and either merge them to the master branch or suggest fixes
+
