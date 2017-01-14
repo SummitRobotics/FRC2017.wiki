@@ -6,3 +6,5 @@
 -    2017 FRC Control System: <http://wpilib.screenstepslive.com/s/4485>
 
 -    FIRST Steamworks Game Materials: <http://www.firstinspires.org/resource-library/frc/competition-manual-qa-system>
+
+-    Summit Robotics Website: <http://www.summitrobotics.com>
