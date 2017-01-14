@@ -1,7 +1,7 @@
 [<< Back to Home](https://github.com/SummitRobotics/FRC2017/wiki/Home)
 # Downloading and Modifying the code
 ## Importing the code into Eclipse
-1. Download project as a .ZIP file
+1. Download project as a .ZIP file (located in the "Clone or download" dropdown)
 
 2. Extract the downloaded .ZIP to your Eclipse workspace
 
