@@ -2,6 +2,6 @@
 
 [Code Reference](https://github.com/SummitRobotics/FRC2017/wiki/Code-Reference)
 
-[Downloading and Modifying the Code](https://github.com/SummitRobotics/FRC2017/wiki/Project-Help)
+[Downloading and Modifying the Code](https://github.com/SummitRobotics/FRC2017/wiki/Code-Downloading-and-Modifying)
 
 [Resources](https://github.com/SummitRobotics/FRC2017/wiki/Resources)
