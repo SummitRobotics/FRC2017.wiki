@@ -16,11 +16,9 @@
 
 2. Drag the "5468_2017_Code" folder from your Eclipse workspace to the area that says "Drag files here to add them to your repository" - it should upload the folders and files correctly
 
-**IMPORTANT**
-Make sure the file system you are uploading is the same as it was originally, or everything will get screwed up!
+**IMPORTANT:** Make sure the file system you are uploading is the same as it was originally, or everything will get screwed up!
 
-**ALSO VERY IMPORTANT**
-3. In the "Commit changes" box near the bottom, click the button next to "Create a new branch for this commit and start a new pull request" to select it
+3. In the "Commit changes" box near the bottom, click the button next to "Create a new branch for this commit and start a new pull request" to select it **<- make sure you do this correctly**
 
 4. Click "Propose changes", now a new page should open that says "Open a pull request"
 
