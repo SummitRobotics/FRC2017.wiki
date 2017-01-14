@@ -17,7 +17,7 @@
 
 1. On the project's main GitHub page, click "Upload files"
 
-2. Drag the "5468_2017_Code" folder from your Eclipse workspace to the area that says "Drag files here to add them to your repository" **or** choose the "5468_2017_Code" folder using the "choose your files" button - it should upload the folders and files correctly
+2. Drag the "5468_2017_Code" folder from your Eclipse workspace to the area that says "Drag files here to add them to your repository" **or** choose the "5468_2017_Code" folder from your workspace using the "choose your files" button - it should upload the folders and files correctly
 
 3. In the "Commit changes" box near the bottom, click the button next to "Create a new branch for this commit and start a new pull request" to select it **<- make sure you do this correctly**
 
