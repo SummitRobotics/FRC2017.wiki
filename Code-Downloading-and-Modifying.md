@@ -29,5 +29,5 @@
 
 7. Click "Create pull request" - the repository manager will review your changes and either merge them to the master branch or suggest fixes
 
-8. Feel proud that you made a difference
+8. Feel proud that you made a difference - Hooray!
 
