@@ -23,7 +23,7 @@
 
 4. Click "Propose changes", now a new page should open that says "Open a pull request"
 
-5. Title your changes something meaningful, like "Fixed the vision system" or "Fixed a bug that causes the robot to explode"
+5. Title your changes something meaningful, like "Fixed the vision system" or "Fixed a bug that caused the robot to explode"
 
 6. Leave any comments as needed
 
