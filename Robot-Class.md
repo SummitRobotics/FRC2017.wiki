@@ -3,7 +3,7 @@
 
 From Package: org.first.frc.team5468.robot
 
-## Global Variables
+## Public Variables
 
 - hardwareMap
  + Type: RobotMap
@@ -12,7 +12,7 @@ From Package: org.first.frc.team5468.robot
  + Type: ProgramManager
  + Instance of the class that manages all of the autonomous and teleop programs that the robot can run
 
-## Local Variables
+## Class Variables
 
 - autoChooser
  + Type: SendableChooser<String>
