@@ -7,5 +7,8 @@ From Package: org.first.frc.team5468.robot
 
 - hardwareMap
  + Type: RobotMap
- + Instance of the class that manages the robot's hardware 
+ + Instance of the class that manages the robot's hardware
+- programManager
+ + Type: ProgramManager
+ + Instance of the class that manages all of the autonomous and teleop programs that the robot can run 
 ## Global Methods
