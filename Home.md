@@ -5,6 +5,8 @@
 
 -    [Downloading and Modifying the Code](https://github.com/SummitRobotics/FRC2017/wiki/Code-Downloading-and-Modifying)
 
+-    [Uploading Code to a Robot](https://github.com/SummitRobotics/FRC2017/wiki/Code-Downloading-and-Modifying)
+
 -    [Raising Issues](https://github.com/SummitRobotics/FRC2017/wiki/Raising-Issues)
 
 -    [Resources](https://github.com/SummitRobotics/FRC2017/wiki/Resources)
