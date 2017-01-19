@@ -15,5 +15,7 @@
 
 6. Delete everything within the "src" folder of this new project, and then copy all the packages from your original project's "src" folder to this new project's "src" folder
 
-7. Upload the code to the robot using step 2 of this tutorial
+7. Upload the code to the robot
+
+8. Delete this new project from Eclipse (and your computer) after the code has been uploaded
 
